@@ -1,0 +1,9 @@
+{"ts":"2025-11-29T02:12:30.396Z","source":"FIMS","msg":"REGISTER_IN","who":"UASSP_A"}
+{"ts":"2025-11-29T02:12:33.630Z","source":"FIMS","msg":"REGISTER_IN","who":"UASSP_B"}
+{"ts":"2025-11-29T02:12:54.669Z","source":"FIMS","msg":"SDSP_GEOFENCE_RESULT","traceId":"tr-2f958c7d-af4a-42f7-a506-bfc44511c708","flightPlanId":"fp-demo-dfcc3747","who":"UASSP_A","ok":true,"allowed":false,"noFlyHits":[{"id":"NFZ1","name":"Test No-Fly Zone","where":["start","segment","end"]}]}
+{"ts":"2025-11-29T02:12:54.670Z","source":"FIMS","msg":"FLIGHT_PLAN_REJECTED","traceId":"tr-2f958c7d-af4a-42f7-a506-bfc44511c708","flightPlanId":"fp-demo-dfcc3747","reason":"GEOFENCE_BLOCKED"}
+{"ts":"2025-11-29T02:14:06.521Z","source":"FIMS","msg":"SDSP_GEOFENCE_RESULT","traceId":"tr-352b997c-f411-4649-8605-681082e58905","flightPlanId":"fp-demo-fbf6abd2","who":"UASSP_A","ok":true,"allowed":true,"noFlyHits":[]}
+{"ts":"2025-11-29T02:14:06.523Z","source":"FIMS","msg":"FLIGHT_PLAN_FILED_IN","traceId":"tr-352b997c-f411-4649-8605-681082e58905","flightPlanId":"fp-demo-fbf6abd2","who":"UASSP_A"}
+{"ts":"2025-11-29T02:14:06.524Z","source":"FIMS","msg":"NOTIFY_OUT","traceId":"tr-352b997c-f411-4649-8605-681082e58905","flightPlanId":"fp-demo-fbf6abd2","to":"UASSP_B","originalType":"FLIGHT_PLAN_FILED"}
+{"ts":"2025-11-29T02:14:26.467Z","source":"FIMS","msg":"NOTIFY_OUT","traceId":"tr-227b97b9-c45b-4bd2-a1c0-5b3d4369ae9a","flightPlanId":"fp-demo-fbf6abd2","to":"UASSP_B","originalType":"EVENT"}
+{"ts":"2025-11-29T02:14:26.981Z","source":"FIMS","msg":"NOTIFY_OUT","traceId":"tr-9094cb55-c50c-45a4-95a6-b3946885aac0","flightPlanId":"fp-demo-fbf6abd2","to":"UASSP_B","originalType":"EVENT"}

@@ -1,0 +1,17 @@
+{"ts":"2025-11-27T23:28:49.859Z","source":"UASSP_B","msg":"REGISTER_OUT"}
+{"ts":"2025-11-27T23:28:49.863Z","source":"UASSP_B","msg":"BOOT"}
+{"ts":"2025-11-27T23:35:40.229Z","source":"UASSP_B","msg":"REGISTER_OUT"}
+{"ts":"2025-11-27T23:35:40.232Z","source":"UASSP_B","msg":"BOOT"}
+{"ts":"2025-11-27T23:35:48.573Z","source":"UASSP_B","msg":"NOTIFY_IN","traceId":"tr-abf2327b-8e7e-4aeb-b5a3-938f97d1de55","trace":[{"hop":"UASSP_PEER","name":"UASSP_B","t_peer_in":"2025-11-27T23:35:48.573Z"}]}
+{"ts":"2025-11-27T23:36:08.582Z","source":"UASSP_B","msg":"NOTIFY_IN","traceId":"tr-284a8fd4-ab70-44b0-ad75-d25c0bbd218f","eventId":"evt-1764286568575","trace":[{"hop":"UASSP_ORIGIN","name":"UASSP_A","t_detect":"2025-11-27T23:36:08.575Z"},{"hop":"UASSP_PEER","name":"UASSP_B","t_peer_in":"2025-11-27T23:36:08.582Z"}]}
+{"ts":"2025-11-27T23:36:09.094Z","source":"UASSP_B","msg":"NOTIFY_IN","traceId":"tr-edb6c67b-ff95-4a37-96ec-8b13dc8188ad","eventId":"evt-1764286569088","trace":[{"hop":"UASSP_ORIGIN","name":"UASSP_A","t_detect":"2025-11-27T23:36:09.088Z"},{"hop":"UASSP_PEER","name":"UASSP_B","t_peer_in":"2025-11-27T23:36:09.094Z"}]}
+{"ts":"2025-11-27T23:50:17.948Z","source":"UASSP_B","msg":"REGISTER_OUT"}
+{"ts":"2025-11-27T23:50:17.952Z","source":"UASSP_B","msg":"BOOT"}
+{"ts":"2025-11-27T23:55:55.268Z","source":"UASSP_B","msg":"NOTIFY_IN","traceId":"tr-5270e91d-27c1-456b-baa4-82c9834882a5","eventId":"evt-1764287755258","trace":[{"hop":"UASSP_ORIGIN","name":"UASSP_A","t_detect":"2025-11-27T23:55:55.258Z"},{"hop":"UASSP_PEER","name":"UASSP_B","t_peer_in":"2025-11-27T23:55:55.268Z"}]}
+{"ts":"2025-11-27T23:55:55.777Z","source":"UASSP_B","msg":"NOTIFY_IN","traceId":"tr-c61fd4ad-cd29-4337-82b4-799969b43f2c","eventId":"evt-1764287755770","trace":[{"hop":"UASSP_ORIGIN","name":"UASSP_A","t_detect":"2025-11-27T23:55:55.770Z"},{"hop":"UASSP_PEER","name":"UASSP_B","t_peer_in":"2025-11-27T23:55:55.777Z"}]}
+{"ts":"2025-11-27T23:55:56.287Z","source":"UASSP_B","msg":"NOTIFY_IN","traceId":"tr-9d36b853-3442-4860-b24b-770fbad62196","eventId":"evt-1764287756281","trace":[{"hop":"UASSP_ORIGIN","name":"UASSP_A","t_detect":"2025-11-27T23:55:56.281Z"},{"hop":"UASSP_PEER","name":"UASSP_B","t_peer_in":"2025-11-27T23:55:56.287Z"}]}
+{"ts":"2025-11-29T02:12:33.617Z","source":"UASSP_B","msg":"REGISTER_OUT"}
+{"ts":"2025-11-29T02:12:33.622Z","source":"UASSP_B","msg":"BOOT"}
+{"ts":"2025-11-29T02:14:06.527Z","source":"UASSP_B","msg":"NOTIFY_IN","traceId":"tr-352b997c-f411-4649-8605-681082e58905","trace":[{"hop":"UASSP_PEER","name":"UASSP_B","t_peer_in":"2025-11-29T02:14:06.527Z"}]}
+{"ts":"2025-11-29T02:14:26.470Z","source":"UASSP_B","msg":"NOTIFY_IN","traceId":"tr-227b97b9-c45b-4bd2-a1c0-5b3d4369ae9a","eventId":"evt-1764382466465","trace":[{"hop":"UASSP_ORIGIN","name":"UASSP_A","t_detect":"2025-11-29T02:14:26.465Z"},{"hop":"UASSP_PEER","name":"UASSP_B","t_peer_in":"2025-11-29T02:14:26.470Z"}]}
+{"ts":"2025-11-29T02:14:26.984Z","source":"UASSP_B","msg":"NOTIFY_IN","traceId":"tr-9094cb55-c50c-45a4-95a6-b3946885aac0","eventId":"evt-1764382466978","trace":[{"hop":"UASSP_ORIGIN","name":"UASSP_A","t_detect":"2025-11-29T02:14:26.978Z"},{"hop":"UASSP_PEER","name":"UASSP_B","t_peer_in":"2025-11-29T02:14:26.984Z"}]}
